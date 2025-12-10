@@ -9,8 +9,8 @@ class HomeController extends Controller
     public function index()
     {
         return view('welcome', [
-            'nama' => 'Firman',
-            'nim' => '2306107'
+            'nama' => 'Bagas sjw',
+            'nim' => '2306018' // Atau gunakan 'nim' => '2306018'
         ]);
     }
 
